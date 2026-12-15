@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import "./App.css";
 
-const API_BASE_URL = "https://zimbuild-ai.onrender.com";
+
+const API_BASE_URL = "https://zimbuild-ai-x0mf.onrender.com";
 const GOOGLE_CLIENT_ID = import.meta.env.VITE_GOOGLE_CLIENT_ID || "";
 
 const getAuthHeaders = () => {

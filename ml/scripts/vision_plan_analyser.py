@@ -22,7 +22,7 @@ IMAGE_PATH = Path(
 load_dotenv()
 OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
 
-MODEL = "google/gemini-2.5-flash"
+MODEL = "qwen/qwen2.5-vl-72b-instruct"
 
 # 100 = 1:100
 USER_SCALE_RATIO = 100
